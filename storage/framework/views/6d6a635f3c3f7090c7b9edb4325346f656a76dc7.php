@@ -1,0 +1,1 @@
+<?php /**PATH /home/u806400198/domains/web-vasquez.com/public_html/resources/views/front/theme/preloader.blade.php ENDPATH**/ ?>
